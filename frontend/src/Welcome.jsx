@@ -74,7 +74,7 @@ function Welcome() {
               onClick={() => setShowLogin(true)}
               className="px-8 py-3 bg-blue-600 text-white font-semibold rounded-full shadow-sm hover:bg-blue-700 active:scale-[0.99] transition cursor-pointer"
             >
-              Login
+              Enter Patient Details 
             </button>
           </div>
 
